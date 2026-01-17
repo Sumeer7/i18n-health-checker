@@ -1,0 +1,16 @@
+{
+  "common": {
+    "button": {
+      "save": "Enregistrer",
+      "cancel": "Annuler"
+    },
+    "message": {
+      "welcome": "Bienvenue, {name}!",
+      "goodbye": "Au revoir!"
+    }
+  },
+  "app": {
+    "title": "Mon Application"
+  }
+}
+

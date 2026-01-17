@@ -1,0 +1,20 @@
+{
+  "common": {
+    "button": {
+      "save": "Save",
+      "cancel": "Cancel",
+      "delete": "Delete"
+    },
+    "message": {
+      "welcome": "Welcome, {name}!",
+      "goodbye": "Goodbye, {name}!"
+    }
+  },
+  "app": {
+    "title": "My Application",
+    "settings": {
+      "title": "Settings"
+    }
+  }
+}
+
